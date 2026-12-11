@@ -19,8 +19,6 @@ make assets   CANOE_PAYLOAD=/path/to/canoe-payload.zip   HAWI_PAYLOAD=/path/to/h
 ./gradlew assembleDebug
 ```
 
-Release 构建使用固定签名，需配置 `SIGNING_STORE_FILE`、`SIGNING_STORE_PASSWORD`、`SIGNING_KEY_ALIAS`、`SIGNING_KEY_PASSWORD`。私钥不随源码分发；自行构建可以调试版本开发，不能用另一份签名覆盖已安装正式版。
-
-正式版由维护者配置仓库 Secrets，云端检查签名身份后构建。分发包含 APK、SHA256SUMS、sources.lock.json 和 build-provenance.json。
+分发包含 APK、SHA256SUMS、sources.lock.json 和 build-provenance.json。
 
 应用基于 SuperTurtleDev/gbl_root_canoe 中的管理器适配，使用 GPL-3.0。组件许可及来源见应用内置许可文件和源码仓库 NOTICE。
